@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Portfolio</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+/* ================= BODY ================= */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(135deg, #0f0c29, #302b63, #24243e); /* dark metallic tech gradient */
+    color: #e0e0e0;
+}
+
+/* ================= HEADER ================= */
+header {
+    background: linear-gradient(90deg, #1f1f1f, #3b3b3b);
+    color: #00ffff; /* neon cyan */
+    text-align: center;
+    padding: 25px;
+    border-bottom: 2px solid #00ffff;
+}
+
+/* ================= CONTAINER ================= */
+.container {
+    max-width: 950px;
+    margin: auto;
+}
+
+/* ================= SECTIONS ================= */
+section {
+    background: linear-gradient(145deg, #1a1a1a, #2b2b2b);
+    margin: 20px;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 6px 15px rgba(0,255,255,0.1);
+}
+
+h2 {
+    color: #00ffff;
+    margin-top: 0;
+}
+
+ul li {
+    color: #c0f0f0;
+}
+
+/* ================= PROJECTS ================= */
+/* Grid */
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+}
+
+/* Project Card */
+.project-card {
+    background: linear-gradient(145deg, #2a2a2a, #1f1f1f);
+    border: 1px solid #00ffff;
+    border-radius: 12px;
+    padding: 18px;
+    box-shadow: 0 6px 20px rgba(0,255,255,0.15);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px rgba(0,255,255,0.4);
+}
+
+.project-title {
+    font-size: 18px;
+    font-weight: bold;
+    color: #00ffff;
+    margin-bottom: 10px;
+}
+
+/* Button */
+.view-btn {
+    background-color: #00ffff;
+    color: #1f1f1f;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.view-btn:hover {
+    background-color: #00bfbf;
+}
+
+/* Hidden Description */
+.project-desc {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.4s ease;
+    font-size: 14px;
+    margin-top: 10px;
+    color: #c0f0f0;
+}
+
+.project-card.active .project-desc {
+    max-height: 200px;
+}
+
+/* ================= FOOTER ================= */
+footer {
+    text-align: center;
+    padding: 15px;
+    background-color: #111;
+    color: #00ffff;
+    border-top: 2px solid #00ffff;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Mengie V. Patalinghog</h1>
+    <p>BS Information Technology - 3rd Year</p>
+</header>
+
+<div class="container">
+
+<!-- Personal Info -->
+<section>
+    <h2>👤 Personal Information</h2>
+    <p><strong>Name:</strong> Mengie V. Patalinghog</p>
+    <p><strong>Course:</strong> BS Information Technology</p>
+    <p><strong>Year:</strong> 3rd Year</p>
+</section>
+
+<!-- Career Objective -->
+<section>
+    <h2>🎯 Career Objective</h2>
+    <p>
+        To become a skilled IT professional and contribute to innovative technology solutions 
+        while continuously improving my technical and problem-solving skills.
+    </p>
+</section>
+
+<!-- Skills -->
+<section>
+    <h2>🛠 Skills</h2>
+    <ul>
+        <li>HTML & CSS</li>
+        <li>JavaScript</li>
+        <li>Arduino & IoT</li>
+        <li>Database Management</li>
+    </ul>
+</section>
+
+<!-- Projects -->
+<section>
+    <h2>📂 Projects</h2>
+
+    <div class="projects-grid">
+
+        <div class="project-card">
+            <div class="project-title">📊 Data Analytics</div>
+            <button class="view-btn" onclick="toggleCard(this)">View Details</button>
+            <div class="project-desc">
+                Analyzed datasets and created interactive charts and dashboards to visualize trends and support data-driven decision making.
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="project-title">🏦 Banking System</div>
+            <button class="view-btn" onclick="toggleCard(this)">View Details</button>
+            <div class="project-desc">
+                Developed a banking management system with account registration, deposit, withdrawal, and balance inquiry using database integration.
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="project-title">🚗 Arduino Parking System</div>
+            <button class="view-btn" onclick="toggleCard(this)">View Details</button>
+            <div class="project-desc">
+                Built a smart parking lot system using Arduino sensors to monitor vehicle entry and exit and display available parking spaces in real time.
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="project-title">🍔 Nicey Burger Sales System</div>
+            <button class="view-btn" onclick="toggleCard(this)">View Details</button>
+            <div class="project-desc">
+                Designed a sales and inventory monitoring system to track daily transactions, manage stock levels, and generate sales reports.
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- Contact Info -->
+<section>
+    <h2>📞 Contact Information</h2>
+    <p>Email: patalinghogmengie@gmail.com</p>
+    <p>Facebook: Mengie Villaceran Patalinghog</p>
+    <p>Cellphone Number: 0950-385-3280</p>
+</section>
+
+</div>
+
+<footer>
+    <p>© 2026 Mengie Patalinghog</p>
+</footer>
+
+<script>
+function toggleCard(button) {
+    const card = button.parentElement;
+    card.classList.toggle("active");
+}
+</script>
+
+</body>
+</html>
